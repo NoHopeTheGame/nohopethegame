@@ -98,8 +98,12 @@
             box-shadow: 0 0 24px rgba(143, 191, 127, 0.35);
         }
 
-        @media (max-width: 768px) {
+        /* Stack the games when the screen is taller than it is wide */
+        @media (orientation: portrait) {
             .games { flex-direction: column; }
+        }
+        /* Smaller buttons on small screens, in either orientation */
+        @media (max-width: 768px), (max-height: 500px) {
             .play { height: 3.25rem; }
             .play.escape { font-size: 1.4rem; }
             .play.experiment { font-size: 0.8rem; letter-spacing: 0.2em; }
